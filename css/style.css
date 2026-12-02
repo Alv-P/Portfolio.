@@ -1,6 +1,6 @@
 /* ========== FONT & RESET ========== */
 /* Imports the font and removes default browser spacing/styles. */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 * {
   margin: 0;
   padding: 0;
@@ -9,17 +9,18 @@
   border: none;
   outline: none;
   scroll-behavior: smooth;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'DM Sans', sans-serif;
 }
 
 /* ========== COLOR VARIABLES ========== */
 /* Stores reusable colors so the site's theme is easy to change. */
 :root{
-  --bg-color: #1f242d;
-  --second-bg-color: #323946;
-  --text-color: #fff;
-  --main-color: #0ef;
-  --darkening: rgba(0,0,0,0.2);
+  --bg-color: #101923;
+  --second-bg-color: #172331;
+  --text-color: #edf3f7;
+  --main-color: #b8f26a;
+  --muted-color: #a9bac9;
+  --darkening: rgba(3, 12, 21, 0.45);
 }
 
 /* ========== GLOBAL STYLES ========== */
@@ -39,8 +40,8 @@ span{
 }
 
 section{
-  min-height: 100vh;
-  padding: 100px 9%;
+  min-height: auto;
+  padding: 12rem 9%;
 }
 
 /* ========== HEADER ========== */
@@ -568,6 +569,59 @@ section{
   .contact form .input-box input{
     width: 100%;
   }
+}
+
+/* ========== REFINED PORTFOLIO THEME ========== */
+.header{ padding: 1.8rem 9%; background: rgba(16, 25, 35, .86); backdrop-filter: blur(14px); }
+.header.sticky{ border-bottom-color: rgba(237, 243, 247, .1); }
+.logo, .heading, .home-content h1, .home-content h3, .about-content h2{ font-family: 'Manrope', sans-serif; }
+.logo{ font-size: 2.2rem; font-weight: 800; }
+.navbar a{ color: var(--muted-color); font-size: 1.45rem; margin-left: 2.4rem; }
+
+.home{ display: grid; grid-template-columns: 1.05fr .95fr; gap: 8rem; min-height: 100vh; }
+.home-img img{ width: min(100%, 46rem); margin-left: auto; border-radius: 2.4rem; filter: saturate(.86) contrast(1.04); animation: none; }
+.home-content h1{ font-size: clamp(5.5rem, 8vw, 9rem); font-weight: 800; line-height: 1; letter-spacing: -.07em; margin: 1.2rem 0; }
+.home-content h3{ max-width: 58rem; font-size: clamp(2.6rem, 4vw, 4.7rem); font-weight: 600; letter-spacing: -.04em; line-height: 1.12; }
+.home-content p, .about-content p, .section-intro{ color: var(--muted-color); }
+.hero-copy{ max-width: 55rem; font-size: 1.8rem !important; line-height: 1.7; }
+.eyebrow{ color: var(--main-color) !important; font-size: 1.3rem !important; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+.section-kicker{ text-align: center; margin-bottom: 1rem; }
+.hero-actions{ display: flex; align-items: center; gap: 2rem; margin-top: 3rem; }
+
+.social-media a{ display: inline-grid; place-items: center; width: 3.8rem; height: 3.8rem; margin-right: .8rem; border: 1px solid rgba(237, 243, 247, .18); border-radius: 50%; }
+.btn{ padding: 1.2rem 2rem; border-radius: .8rem; box-shadow: none; color: #122019; font-size: 1.5rem; letter-spacing: .02rem; }
+.btn:hover{ color: #122019; box-shadow: 0 .8rem 2rem rgba(184, 242, 106, .18); transform: translateY(-.2rem); }
+.text-link{ color: var(--text-color); font-size: 1.6rem; font-weight: 700; }
+.text-link i{ color: var(--main-color); font-size: 2rem; vertical-align: middle; transition: transform .2s ease; }
+.text-link:hover i{ transform: translateX(.4rem); }
+
+.about{ gap: 8rem; }
+.about-img img{ width: min(100%, 40rem); border-radius: 2.4rem; filter: saturate(.82); }
+.about-content h2{ font-size: clamp(3.8rem, 5vw, 5.5rem); letter-spacing: -.05em; }
+.about-content p{ font-size: 1.7rem; line-height: 1.75; }
+.heading{ font-size: clamp(3.8rem, 5vw, 5.5rem); letter-spacing: -.06em; color: var(--text-color); }
+.portfolio, .certificates{ background: var(--second-bg-color); }
+.portfolio-container{ gap: 2rem; }
+.portfolio-container .portfolio-box{ border-radius: 1.4rem; }
+.portfolio-box .portfolio-layer{ background: linear-gradient(rgba(12, 23, 34, .08), rgba(12, 23, 34, .92)); }
+.portfolio-layer h4{ font-family: 'Manrope', sans-serif; }
+
+.skill-panel, .certificate-card, .experience-card{ border-color: rgba(237, 243, 247, .11); border-radius: 1.2rem; box-shadow: none; }
+.skill-panel{ border-left: .4rem solid var(--main-color); }
+.certificate-card{ background: var(--bg-color); }
+.experience-card{ background: var(--second-bg-color); }
+.certificate-card:hover, .experience-card:hover{ border-color: rgba(184, 242, 106, .75); }
+.experience-icon{ background: rgba(184, 242, 106, .12); color: var(--main-color); }
+.experience-meta, .certificate-source, .panel-label{ color: var(--main-color); }
+
+@media (max-width: 750px){
+  section{ padding: 9rem 6%; }
+  .header{ padding: 1.8rem 6%; }
+  .home{ grid-template-columns: 1fr; gap: 4rem; text-align: left; }
+  .home-img{ order: -1; text-align: center; }
+  .home-img img{ width: min(78vw, 37rem); margin: 0; }
+  .about{ gap: 4rem; }
+  .hero-actions{ flex-wrap: wrap; }
 }
 
 @media (max-width: 365px){

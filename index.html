@@ -4,8 +4,10 @@
 <!-- Sets up the page title, character encoding, icons, and stylesheet link. -->
 <head>
   <meta charset="UTF-8">
-  <meta> http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>Portfolio.</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alvin Paul - Computer Science student, software developer, and cybersecurity builder.">
+  <title>Alvin Paul | Software Developer</title>
 
   <!-- box icons -->
   <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
@@ -19,7 +21,7 @@
   <!-- ========== HEADER NAVIGATION ========== -->
   <!-- Fixed navigation bar used to jump between each page section. -->
   <header class = "header" id = "home">
-    <a href="#" class="logo">Portfolio.</a>
+    <a href="#home" class="logo">AP<span>.</span></a>
 
     <i class = 'bx bx-menu' id='menu-icon'></i>
 
@@ -39,23 +41,23 @@
   <section class = "home" id = "home">
     <div class = "home-content">
       <!-- A Short Introduction -->
-      <h3>Hello, My Name Is </h3>
+      <p class="eyebrow">Computer Science student · McMaster University</p>
       <h1>Alvin Paul</h1>
-      <h3>And I'm a <span class = "multiple-text"></span></h3>
-      <p>Feel free to explore my website and check out my projects!</p>
+      <h3>Building thoughtful software for <span class = "multiple-text"></span></h3>
+      <p class="hero-copy">I build full-stack tools and security-minded AI experiences, with hands-on work in Python, Java, Next.js, and FastAPI.</p>
 
       <!-- Social Links -->
       <div class = "social-media">
-        <a href="https://www.linkedin.com/in/alvinpaul2026/?skipRedirect=true" target="_blank"><i class='bx bxl-linkedin'></i></a>
-        <a href="https://github.com/Alv-P" target="_blank"><i class='bx bxl-github'></i></a>
-        <a href="https://alvinpaulp08@gmail.com" target="_blank"><i class='bx bxl-gmail'></i></a>
-        <a href="https://www.instagram.com/alvinp_12/" target="_blank"><i class='bx bxl-instagram'></i></a>
+        <a href="https://www.linkedin.com/in/alvinpaul2026/?skipRedirect=true" target="_blank" rel="noopener noreferrer" aria-label="Alvin on LinkedIn"><i class='bx bxl-linkedin'></i></a>
+        <a href="https://github.com/Alv-P" target="_blank" rel="noopener noreferrer" aria-label="Alvin on GitHub"><i class='bx bxl-github'></i></a>
+        <a href="mailto:alvinpaulp08@gmail.com" aria-label="Email Alvin"><i class='bx bxl-gmail'></i></a>
+        <a href="https://www.instagram.com/alvinp_12/" target="_blank" rel="noopener noreferrer" aria-label="Alvin on Instagram"><i class='bx bxl-instagram'></i></a>
       </div>
 
-      <!-- Downloadable CV file will be added later on, but currently is not being used -->
-      <!-- <div class = "btn">
-        <a href="#home" class="btn">Download CV</a>
-      </div> -->
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn">View my work</a>
+        <a href="#contact" class="text-link">Get in touch <i class='bx bx-right-arrow-alt' aria-hidden="true"></i></a>
+      </div>
     </div>
     <!-- Profile Image -->
     <div class = "home-img">
@@ -72,18 +74,11 @@
     </div>
     <!-- Background Information on Who I am -->
     <div class = "about-content"> 
-      <h2>About <span>Me</span></h2>
-      <h3><span class = multiple-text-about></span>!</h3>
-      <p>Hi! My name is Alvin Paul, 
-        and I am a junior developer with a passion for creating 
-        innovative and user-friendly applications. I have experience in 
-        various programming languages and frameworks, and I am always 
-        eager to learn and grow in the field of software development. 
-        I am dedicated to delivering high-quality work and collaborating 
-        effectively with teams to achieve project goals.</p>    
-      <div class = "btn">
-        <a href="#" class="btn">Read More</a>
-      </div> 
+      <p class="eyebrow">About</p>
+      <h2>A builder with a <span>security mindset.</span></h2>
+      <p>I’m a first-year Computer Science (Co-op) student at McMaster University. I enjoy taking ambiguous technical problems from a clear plan to a useful, well-documented solution—whether that means hardening an LLM workflow, building a dashboard, or collaborating on a robotics team.</p>
+      <p>Outside the classroom, I lead projects with Riipen Labs, develop for McMaster Cyber Society, and keep learning through cybersecurity competitions and hands-on AI/ML work.</p>
+      <a href="#experiences" class="text-link">Explore my experience <i class='bx bx-right-arrow-alt' aria-hidden="true"></i></a>
     </div>
   </section>
 
@@ -91,7 +86,8 @@
   <!-- Displays project cards with images, descriptions, and GitHub links. -->
   <section class = "portfolio" id = "portfolio">
     <!-- Portfolio Containing My Latest Projects -->
-    <h2 class = "heading">Latest <span>Projects</span></h2>
+    <p class="eyebrow section-kicker">Selected work</p>
+    <h2 class = "heading">Projects with <span>purpose.</span></h2>
     <div class="project-tabs">
       <div class="tab-list" role="tablist" aria-label="Project status">
         <button class="project-tab active" role="tab" id="completed-projects-tab" aria-selected="true" aria-controls="completed-projects-panel" data-project-tab="completed-projects-panel">Featured Projects</button>
@@ -123,8 +119,8 @@
           <img src="assets/images/portfolio2-img.png" alt="">
         </div>
         <div class = "portfolio-layer">
-          <h4>Chess Club Homepage</h4>
-          <p>A homepage designated for Aldershot Highschool's Chess Club, centralizing any information for a Chess Club memeber or person intersted in Chess Club.</p>
+          <h4>Chess Club Dashboard</h4>
+          <p>A Next.js home for Aldershot High School’s Chess Club, bringing announcements, activities, and resources together in one place.</p>
           <a href="https://github.com/ALDLions-Chess/ald-chess_club" target="_blank"><i class='bx bx-link-external'></i></a>
         </div>
       </div>
@@ -153,8 +149,8 @@
             <img src="assets/images/portfolio4-img.png" alt="Abstract artwork representing the LLM prompt injection guardrail project">
           </div>
           <div class = "portfolio-layer">
-            <h4>LLM Prompt Injection Guardrail</h4>
-            <p>A Python reverse-proxy firewall that screens LLM API traffic for prompt-injection attempts before requests reach a language model.</p>
+            <h4>P.I.F.F.A.I.</h4>
+            <p>An open-source Python reverse-proxy firewall that screens prompts and uploads for direct and indirect prompt injection before they reach an LLM.</p>
             <a href="https://github.com/Alv-P/LLM-Firewall" target="_blank" rel="noopener noreferrer" aria-label="View the LLM Prompt Injection Guardrail project on GitHub"><i class='bx bx-link-external'></i></a>
           </div>
         </div>
@@ -165,39 +161,40 @@
   <!-- ========== SKILLS ========== -->
   <!-- Select a skill to learn where it was developed. -->
    <section class = "skills" id = "skills">
-    <h2 class = "heading">My <span>Skills</span></h2>
-    <p class="section-intro">Select a skill to see how I built experience with it.</p>
+    <p class="eyebrow section-kicker">Toolkit</p>
+    <h2 class = "heading">How I <span>build.</span></h2>
+    <p class="section-intro">A focused technical toolkit shaped by software, AI, and cybersecurity work.</p>
     <div class="skills-tabs" data-tabs>
       <div class="tab-list" role="tablist" aria-label="Skills">
         <button class="skill-tab active" role="tab" id="java-tab" aria-selected="true" aria-controls="java-panel" data-tab="java-panel">Java</button>
         <button class="skill-tab" role="tab" id="python-tab" aria-selected="false" aria-controls="python-panel" data-tab="python-panel" tabindex="-1">Python</button>
         <button class="skill-tab" role="tab" id="javascript-tab" aria-selected="false" aria-controls="javascript-panel" data-tab="javascript-panel" tabindex="-1">JavaScript</button>
-        <button class="skill-tab" role="tab" id="csharp-tab" aria-selected="false" aria-controls="csharp-panel" data-tab="csharp-panel" tabindex="-1">Cybersecurity</button>
+        <button class="skill-tab" role="tab" id="security-tab" aria-selected="false" aria-controls="security-panel" data-tab="security-panel" tabindex="-1">Security &amp; AI</button>
       </div>
 
       <article class="skill-panel active" role="tabpanel" id="java-panel" aria-labelledby="java-tab">
         <span class="panel-label">Featured skill</span>
         <h3>Java</h3>
-        <p>I have developed Java since joining the FRC Team 9263 coding team in 2023, applying it to collaborative robotics work and projects such as Dungeon Crawl. These experiences strengthened my object-oriented design, debugging, and teamwork skills.</p>
+        <p>I have developed Java since joining the FRC Team 9263 programming team in 2023, contributing to collaborative robotics work and projects such as Dungeon Crawl. These experiences strengthened my object-oriented design, debugging, and teamwork skills.</p>
         <span class="skill-level">FRC Team 9263 · Dungeon Crawl</span>
       </article>
       <article class="skill-panel" role="tabpanel" id="python-panel" aria-labelledby="python-tab" hidden>
         <span class="panel-label">Featured skill</span>
         <h3>Python</h3>
-        <p>I built Python and machine-learning foundations through Circuit Stream's AI and ML with Python program, delivered with the University of Toronto. I am now applying Python to the LLM Prompt Injection Guardrail, where secure request handling and clear program logic are essential.</p>
-        <span class="skill-level">AI &amp; ML with Python · Circuit Stream</span>
+        <p>I built Python and machine-learning foundations through Circuit Stream’s AI and ML with Python program. I apply Python, FastAPI, PyMuPDF, and Docker to P.I.F.F.A.I., where secure request handling and adversarial testing are central.</p>
+        <span class="skill-level">FastAPI · Docker · PyMuPDF</span>
       </article>
       <article class="skill-panel" role="tabpanel" id="javascript-panel" aria-labelledby="javascript-tab" hidden>
         <span class="panel-label">Featured skill</span>
         <h3>JavaScript</h3>
-        <p>I developed JavaScript and Next.js as Lead Developer for the Aldershot Chess Club website and through the Vet Finder app. Building these user-facing projects strengthened my ability to create responsive, interactive experiences and work with a team.</p>
-        <span class="skill-level">Aldershot Chess Club · Vet Finder</span>
+        <p>I developed JavaScript and Next.js as team lead and lead developer for the Aldershot Chess Club dashboard. Building user-facing tools strengthened my ability to create responsive, useful experiences and collaborate with a team.</p>
+        <span class="skill-level">Next.js · Full-stack dashboards</span>
       </article>
-      <article class="skill-panel" role="tabpanel" id="csharp-panel" aria-labelledby="csharp-tab" hidden>
+      <article class="skill-panel" role="tabpanel" id="security-panel" aria-labelledby="security-tab" hidden>
         <span class="panel-label">Featured skill</span>
-        <h3>Cybersecurity</h3>
-        <p>I built a security foundation through IBM's Introduction to Cybersecurity Essentials and TryHackMe's Cyber Security 101. I am applying that learning in the LLM Prompt Injection Guardrail by designing a security layer that checks API traffic before it reaches an LLM.</p>
-        <span class="skill-level">IBM · TryHackMe · LLM Guardrail</span>
+        <h3>Security &amp; AI</h3>
+        <p>I pair a cybersecurity foundation with practical LLM work. P.I.F.F.A.I. detects obfuscated prompt-injection payloads and maps its defenses to OWASP LLM01 and LLM02; at CyberSci, my team placed 7th regionally and 15th nationally.</p>
+        <span class="skill-level">OWASP LLM Top 10 · Adversarial testing</span>
       </article>
     </div>
    </section>
@@ -205,8 +202,9 @@
   <!-- ========== CERTIFICATES ========== -->
   <!-- Copy a certificate-card below and update its title, issuer, date, and link to add another credential. -->
   <section class="certificates" id="certificates">
-    <h2 class="heading">My <span>Certificates</span></h2>
-    <p class="section-intro">A growing collection of professional learning and accomplishments.</p>
+    <p class="eyebrow section-kicker">Learning</p>
+    <h2 class="heading">Credentials &amp; <span>training.</span></h2>
+    <p class="section-intro">Continuous learning across cybersecurity, AI, and software development.</p>
     <div class="certificate-grid">
       <article class="certificate-card">
         <p class="certificate-source">IBM</p>
@@ -232,27 +230,47 @@
         <p>Create your Dream App with AI (Issued by CircuitStream in partnership with the University of Toronto on Jul 2025)</p>
         <a class="certificate-link" href="https://www.credly.com/badges/5d763316-ebb4-4b57-9bf4-7c6f7295b22b/linked_in_profile" target="_blank" rel="noopener noreferrer">View credential <i class='bx bxl-linkedin-square' aria-hidden="true"></i></a>
       </article>
+      <article class="certificate-card">
+        <p class="certificate-source">TryHackMe</p>
+        <h3>Cyber Security 101</h3>
+        <p>Hands-on foundational training in cybersecurity concepts and practices, completed in 2025.</p>
+      </article>
     </div>
   </section>
 
   <!-- ========== EXPERIENCE ========== -->
   <!-- Copy an experience-card below and update the organization, role, dates, and description to add another experience. -->
   <section class="experiences" id="experiences">
-    <h2 class="heading">My <span>Experience</span></h2>
-    <p class="section-intro">The clubs, volunteer opportunities, and teams that have helped me grow.</p>
+    <p class="eyebrow section-kicker">Experience</p>
+    <h2 class="heading">Leading and <span>shipping.</span></h2>
+    <p class="section-intro">Technical contributions, leadership, and teamwork beyond the classroom.</p>
     <div class="experience-grid">
       <article class="experience-card">
+        <div class="experience-icon"><i class='bx bx-network-chart' aria-hidden="true"></i></div>
+        <p class="experience-meta">Riipen Labs &middot; Nov 2026 - Present</p>
+        <h3>Project Lead</h3>
+        <p>I lead team planning, task delegation, and progress check-ins for an industry project. As the partner’s primary contact, I help turn requirements into working solutions with teammates and mentors.</p>
+        <span class="experience-type">Leadership &amp; stakeholder communication</span>
+      </article>
+      <article class="experience-card">
+        <div class="experience-icon"><i class='bx bx-shield-quarter' aria-hidden="true"></i></div>
+        <p class="experience-meta">McMaster Cyber Society &middot; Sep 2026 - Present</p>
+        <h3>Software Developer Executive</h3>
+        <p>I develop the society’s official dashboard alongside the executive team, creating a central space for members while balancing ongoing technical work with a full course load.</p>
+        <span class="experience-type">Full-stack development &amp; community</span>
+      </article>
+      <article class="experience-card">
         <div class="experience-icon"><i class='bx bx-code-alt' aria-hidden="true"></i></div>
-        <p class="experience-meta">FRC Team 9263 &middot; Sep 2023 - Present</p>
-        <h3>Coder</h3>
-        <p>I contribute to the robotics team's coding work, applying Java, problem-solving, and teamwork in a fast-paced engineering environment. The team earned District Event Winner recognition in 2025.</p>
+        <p class="experience-meta">FRC Team 9263 &middot; Sep 2023 - Jun 2026</p>
+        <h3>Software Engineer</h3>
+        <p>I contributed Java code to a collaborative robotics team for nearly three seasons, including work on a PhotonVision-based alignment system. The team won the 2025 Waterloo District Event.</p>
         <span class="experience-type">Robotics &amp; software development</span>
       </article>
       <article class="experience-card">
         <div class="experience-icon"><i class='bx bx-code-alt' aria-hidden="true"></i></div>
-        <p class="experience-meta">Aldershot Chess Club &middot; Sep 2025 - Nov 2025</p>
-        <h3>Lead Developer</h3>
-        <p>I led development of the Chess Club website, creating a central online space for club information and resources. This role strengthened my JavaScript, Next.js, communication, and leadership skills.</p>
+        <p class="experience-meta">Aldershot High School Chess Club &middot; Sep 2025 - Jun 2026</p>
+        <h3>Team Lead &amp; Lead Developer</h3>
+        <p>I built a Next.js dashboard for announcements, activities, and resources, helping raise engagement by 200%. I also organized and hosted 15+ monthly chess tournaments.</p>
         <span class="experience-type">Web development &amp; leadership</span>
       </article>
       <article class="experience-card">

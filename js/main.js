@@ -146,20 +146,22 @@ skillTabs.forEach((tab, index) => {
 /* ========== TYPED TEXT ========== */
 /* Creates looping typing animations for the home and about section text. */
 const typed = new Typed('.multiple-text', {
-  strings: ['Junior Developer', 'Student', 'Tech-Enthusiast'],
-  typeSpeed: 100,
-  backSpeed: 100,
-  backDelay: 1000,
+  strings: ['people', 'secure AI', 'real communities'],
+  typeSpeed: 65,
+  backSpeed: 45,
+  backDelay: 1500,
   loop: true
 });
 
-const about_typed = new Typed('.multiple-text-about', {
-  strings: ['Junior Developer', 'Student', 'Tech-Enthusiast'],
-  typeSpeed: 100,
-  backSpeed: 100,
-  backDelay: 1000,
-  loop: true
-});
+if (document.querySelector('.multiple-text-about')) {
+  new Typed('.multiple-text-about', {
+    strings: ['Developer', 'Student', 'Tech Enthusiast'],
+    typeSpeed: 65,
+    backSpeed: 45,
+    backDelay: 1500,
+    loop: true
+  });
+}
 
 /* ========== CONTACT FORM EMAIL ========== */
 /* Sends the contact form information to EmailJS and shows a status message. */
