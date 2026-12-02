@@ -18,8 +18,8 @@
   --bg-color: #101923;
   --second-bg-color: #172331;
   --text-color: #edf3f7;
-  --main-color: #b8f26a;
-  --muted-color: #a9bac9;
+  --main-color: #59d7f2;
+  --muted-color: #a9c6d3;
   --darkening: rgba(3, 12, 21, 0.45);
 }
 
@@ -589,8 +589,8 @@ section{
 .hero-actions{ display: flex; align-items: center; gap: 2rem; margin-top: 3rem; }
 
 .social-media a{ display: inline-grid; place-items: center; width: 3.8rem; height: 3.8rem; margin-right: .8rem; border: 1px solid rgba(237, 243, 247, .18); border-radius: 50%; }
-.btn{ padding: 1.2rem 2rem; border-radius: .8rem; box-shadow: none; color: #122019; font-size: 1.5rem; letter-spacing: .02rem; }
-.btn:hover{ color: #122019; box-shadow: 0 .8rem 2rem rgba(184, 242, 106, .18); transform: translateY(-.2rem); }
+.btn{ padding: 1.2rem 2rem; border-radius: .8rem; box-shadow: none; color: #072531; font-size: 1.5rem; letter-spacing: .02rem; }
+.btn:hover{ color: #072531; box-shadow: 0 .8rem 2rem rgba(89, 215, 242, .22); transform: translateY(-.2rem); }
 .text-link{ color: var(--text-color); font-size: 1.6rem; font-weight: 700; }
 .text-link i{ color: var(--main-color); font-size: 2rem; vertical-align: middle; transition: transform .2s ease; }
 .text-link:hover i{ transform: translateX(.4rem); }
@@ -610,8 +610,8 @@ section{
 .skill-panel{ border-left: .4rem solid var(--main-color); }
 .certificate-card{ background: var(--bg-color); }
 .experience-card{ background: var(--second-bg-color); }
-.certificate-card:hover, .experience-card:hover{ border-color: rgba(184, 242, 106, .75); }
-.experience-icon{ background: rgba(184, 242, 106, .12); color: var(--main-color); }
+.certificate-card:hover, .experience-card:hover{ border-color: rgba(89, 215, 242, .75); }
+.experience-icon{ background: rgba(89, 215, 242, .12); color: var(--main-color); }
 .experience-meta, .certificate-source, .panel-label{ color: var(--main-color); }
 
 @media (max-width: 750px){
